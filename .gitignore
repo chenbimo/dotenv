@@ -22,3 +22,6 @@ pkg.generated.mbti
 .env.*
 *.key
 *.pem
+
+# 官网文案存档,不随包发布
+README.full.md
